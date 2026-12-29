@@ -1,0 +1,9 @@
+{
+  "name": "Academia Bufnițelor",
+  "short_name": "Academia 🦉",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f2ff",
+  "theme_color": "#7666a8",
+  "description": "Aventuri matematice pentru clasa a III-a"
+}
